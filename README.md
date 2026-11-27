@@ -1,6 +1,6 @@
 # Reweighing: reproduction of the discrimination-free classification experiment
 
-Reproduction of the Reweighing method from Kamiran & Calders (2012), *Data preprocessing techniques for classification without discrimination*, made for Assignment 4 of Data Wrangling (INFOMDW). Code: https://github.com/zangphan96/DW-assignment-4
+Reproduction of the Reweighing method from Kamiran & Calders (2012), *Data preprocessing techniques for classification without discrimination*, made for Assignment 4 of Data Wrangling (INFOMDW). Code: https://github.com/zangphan96/Reweighing-Fairness-Reproduction
 
 ## Background
 Historical data often encodes unequal treatment: one group received the favourable label less often than the rest, and a classifier trained on it reproduces this gap. Reweighing is a pre-processing method that fixes the training data instead of the learner. For each combination of group value s and class label c, every training instance gets the weight
